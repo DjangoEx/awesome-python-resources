@@ -462,6 +462,7 @@ Before you head over, read the [Contribution Guide](CONTRIBUTING.md) first. You 
       - [Requestium](https://github.com/tryolabs/requestium)
       - [Splinter](https://github.com/cobrateam/splinter) 
       - [Undetected](https://github.com/ultrafunkamsterdam/undetected-chromedriver)
+      - [nodriver Production Patterns](https://github.com/YasakaH/nodriver-production-patterns)
 
     
     - #### PlayWright
