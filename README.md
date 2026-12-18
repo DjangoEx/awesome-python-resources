@@ -932,6 +932,7 @@ Before you head over, read the [Contribution Guide](CONTRIBUTING.md) first. You 
   - **WebSite**
     - [OWASP Top 10](https://owasp.org/www-project-top-ten/)
     - [OWASP Top 10 for Web with live training](https://application.security/free/owasp-top-10)
+    - [Offline SHA-256 and Ed25519 Release Evidence Bundles in Python](https://quorumproof.com/blog/offline-sha256-ed25519-evidence-bundles/)
     - [SANS SWAT Checklist](https://www.sans.org/cloud-security/securing-web-application-technologies/)
 
 - ### Monitoring
